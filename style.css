@@ -1,0 +1,22 @@
+*{
+    margin:0px;
+    padding:0px;
+     box-sizing: border-box;
+     font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: orangered;
+    color:black;
+}
+.white{
+    background-color: white;
+}
+nav{
+    color:brown;
+    background-color: burlywood;
+    }
+    div header ul li{
+        display: inline;
+        border:solid black 1px;
+        
+    }
